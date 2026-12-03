@@ -44,7 +44,7 @@ Type a command and press **Enter**.
 
 The game is meant for **Windows**, because it uses `system("cls")` and `system("pause")` for the console.
 
-To play right away, run the prebuilt `DungeonC.exe`.
+To play right away, download `DungeonC.exe` from the [Releases](https://github.com/C0nfused-Engineer/Dungeon-C/releases) page and run it.
 
 To build it yourself with GCC (MinGW):
 
@@ -61,7 +61,6 @@ Tip: make the console window tall enough to show the whole title screen.
 ```
 main.c        Game loop, rendering, input, player/enemy logic, title and end screens
 DungeonC.h    Function prototypes and the Player / Enemy structs
-DungeonC.exe  Prebuilt Windows executable
 ```
 
 ### How it works
